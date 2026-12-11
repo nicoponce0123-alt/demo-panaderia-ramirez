@@ -1,2 +1,3 @@
-# demo-panaderia-ramirez
-Demo de tienda en línea para Panadería Ramírez Hnos.
+# Panadería Ramírez Hnos. (demo)
+
+Tienda de demostración con productos de ejemplo. No usa Google Sheets: los cambios hechos en `admin/` se guardan en el navegador de quien la prueba.
